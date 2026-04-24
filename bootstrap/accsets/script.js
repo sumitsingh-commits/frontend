@@ -3,7 +3,7 @@
       infinite: true,
       speed: 600,
       autoplay: true,
-      autoplaySpeed: 1000,
+      autoplaySpeed: 2000,
       arrows: false,
       slidesToShow: 1,
       slidesToScroll: 1
